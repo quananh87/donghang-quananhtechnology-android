@@ -75,7 +75,7 @@ val Xanh = Color(0xFF2E7D32)
 val Do = Color(0xFFC62828)
 
 @Composable
-fun DongHangApp() {
+fun GiaoDienChinh() {
     MaterialTheme(
         colorScheme = darkColorScheme(
             primary = Vang, onPrimary = Den, background = Den, surface = XamDam,
