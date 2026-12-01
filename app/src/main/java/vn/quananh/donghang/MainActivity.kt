@@ -29,7 +29,7 @@ class MainActivity : ComponentActivity() {
             xinQuyen.launch(Manifest.permission.POST_NOTIFICATIONS)
         }
         RecorderManager.ketNoiLai()
-        setContent { DongHangApp() }
+        setContent { GiaoDienChinh() }
     }
 
     /**
